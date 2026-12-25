@@ -60,7 +60,7 @@ struct OverlayView: View {
                 if let t = m.toast {
                     Text(t).font(Self.text(H * 0.019)).padding(.horizontal, H * 0.024).padding(.vertical, H * 0.012)
                         .background(Capsule().fill(.white)).foregroundStyle(.black)
-                        .position(x: g.size.width / 2, y: H * 0.44).transition(.scale(scale: 0.8).combined(with: .opacity))
+                        .position(x: g.size.width / 2, y: H * 0.35).transition(.scale(scale: 0.8).combined(with: .opacity))
                 }
             }
             .foregroundStyle(m.ink)
